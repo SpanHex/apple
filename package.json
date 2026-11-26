@@ -1,0 +1,35 @@
+{
+  "name": "apple-the-art-of-technology",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent, non-commercial fan digital product exhibition celebrating Apple's hardware ecosystem.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "assets": "node scripts/fetch-and-optimize-assets.mjs",
+    "verify": "node scripts/verify-experience.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "hls.js": "^1.5.20",
+    "lenis": "^1.1.20",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "eslint": "^9.23.0",
+    "eslint-config-next": "^15.3.0",
+    "playwright": "^1.52.0",
+    "sharp": "^0.34.1",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.2"
+  }
+}

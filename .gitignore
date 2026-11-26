@@ -1,0 +1,19 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# next.js
+/.next/
+/out/
+
+# build & logs
+/build
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# downloaded originals & audit artifacts
+/source-assets/
+/playwright-audit/
